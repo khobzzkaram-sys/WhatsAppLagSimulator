@@ -1,0 +1,2 @@
+# WhatsAppLagSimulator
+Android Lag Simulator
